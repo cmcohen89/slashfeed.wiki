@@ -10,6 +10,8 @@
 
 # Bonus Features
 
-### Messaging/Chat: CR
+### Direct Messages: CRD
 
-### WebSocket.io
+### AWS
+
+### Live Chat with WebSocket.io (Planned)
