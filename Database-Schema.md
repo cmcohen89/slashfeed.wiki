@@ -4,4 +4,4 @@
 
 # Bonus Database Schema:
 
-![image](https://user-images.githubusercontent.com/103705214/208739980-47d64c8c-83b0-4f28-bf3c-e6268e72c6cc.png)
+![image](https://user-images.githubusercontent.com/103705214/210655165-ef68365f-e6b8-4a57-8cf0-f01842a926b0.png)
